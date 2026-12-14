@@ -10,7 +10,7 @@
     "lint": "npm run lint:eslint && npm run lint:prettier",
     "test": "mocha -t 100s test/**/*.js",
     "coverage": "c8 --reporter=html --reporter=lcov --reporter=json-summary --reporter=text-summary _mocha -- test/**/*.js",
-    "postversion": "git push -u origin $(git rev-parse --abbrev-ref HEAD) --follow-tags && npm publish && echo '…released.'",
+    "postversion": "git push -u origin $(git rev-parse --abbrev-ref HEAD) --follow-tags && echo '…tagged, npm publish runs in GitHub Actions.'",
     "preversion": "echo 'Releasing…' && npm ci",
     "release:major": "npm version major -m 'build: release major version %s'",
     "release:minor": "npm version minor -m 'build: release minor version %s'",
